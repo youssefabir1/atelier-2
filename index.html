@@ -48,6 +48,13 @@
 
             </div>
         </div>
+
+        <div class="barre-notification bg-white pt-2">
+            <div class="number-gb d-flex">
+                <p class="h1">185</p>
+                <p class="text-secondary h6">GB LEFT</p>
+            </div>
+        </div>
     </div>
 
 </body>
@@ -61,7 +68,7 @@
     }
 
     .imgbg {
-        position: fixed !important;
+        position: relative !important;
     }
 
     .parent {
@@ -86,6 +93,7 @@
         margin-left: 60px !important;
         gap: 30px;
         width: 25px;
+        padding: 3px;
         border-radius: 5px;
         background-color: rgb(25, 25, 87) !important;
     }
@@ -95,7 +103,7 @@
         width: 30px;
         border-radius: 5px;
         gap: 30px;
-        padding: 0;
+        padding: 2px;
         margin-left: 50px;
         margin-top: -25px;
     }
@@ -116,6 +124,19 @@
     .card-2 {
         padding: 20px;
         border-radius: 5px;
+    }
+
+    .barre-notification {
+        clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 84% 76%, 50% 75%, 0% 75%);
+        padding: 15px !important;
+        position: relative !important;
+        margin-bottom: 130px !important;
+        margin-left:  -270px !important;
+
+    }
+
+    .number-gb{
+        font-size: 20px;
     }
 </style>
 
